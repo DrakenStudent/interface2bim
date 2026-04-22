@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="../Icons/hacker.png">
+    <title>Subscription & Resources | Portfolio</title>
+</head>
+<body>
+    <div id="topo"></div>
+
+    <div id="bodyindex">
+        <header>
+            <nav>
+                <ul class="menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="CTFs.html">CTFs</a></li>
+                    <li><a href="Form.html">Subscription</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <br style="clear: both;">
+
+        <h1>Subscribe here to be notified of new CTFs!</h1>
+
+<div style="max-width: 800px; margin: 0 auto; padding: 20px;">
+    
+    <h3>Completed Machines Summary</h3>
+    
+    <table style="width: 100%; border-collapse: collapse; margin: 20px 0; background-color: rgba(0, 0, 0, 0.6); border: 1px solid #bc13fe;">
+        <thead>
+            <tr style="background-color: #bc13fe; color: #000;">
+                <th style="padding: 10px; text-align: left;">Machine Name</th>
+                <th style="padding: 10px; text-align: left;">Difficulty</th>
+                <th style="padding: 10px; text-align: left;">Platform</th>
+                <th style="padding: 10px; text-align: left;">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid #bc13fe;">
+                <td style="padding: 10px; color: #fff;">Kenobi</td>
+                <td style="padding: 10px; color: #fff;">Easy</td>
+                <td style="padding: 10px; color: #fff;">TryHackMe</td>
+                <td style="padding: 10px; color: #00ffff;">Almost Completed</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+
+    <h3>Tool Compatibility (WSL vs Native)</h3>
+    <table style="width: 100%; border-collapse: collapse; margin: 20px 0; background-color: rgba(0, 0, 0, 0.6); border: 1px solid #bc13fe;">
+        <thead>
+            <tr style="background-color: #bc13fe; color: #000;">
+                <th style="padding: 10px; text-align: left;">Tool</th>
+                <th style="padding: 10px; text-align: left;">WSL Support</th>
+                <th style="padding: 10px; text-align: left;">Observation</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom: 1px solid #bc13fe;">
+                <td style="padding: 10px; color: #fff;">Nmap</td>
+                <td style="padding: 10px; color: #fff;">Full</td>
+                <td style="padding: 10px; color: #fff;">Works perfectly</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr style="border: 1px solid #bc13fe; margin: 40px 0;">
+
+    <form action="#" method="post">
+                <fieldset style="border: 1px solid #bc13fe; padding: 20px; margin-bottom: 20px;">
+                    <legend style="color: #00ffff; padding: 0 10px;">Personal Information</legend>
+                    
+                    <label>Name:</label><br>
+                    <input type="text" name="name" required><br><br>
+
+                    <label>Email:</label><br>
+                    <input type="email" name="email" required><br><br>
+
+                    <label>Experience Level (1-10):</label><br>
+                    <input type="number" name="level" min="1" max="10"><br><br>
+                </fieldset>
+
+                <fieldset style="border: 1px solid #bc13fe; padding: 20px;">
+                    <legend style="color: #00ffff; padding: 0 10px;">CTF Preferences</legend>
+
+                    <p>Preferred OS for Pentest:</p>
+                    <input type="radio" id="kali" name="os" value="kali">
+                    <label for="kali">Kali Linux</label><br>
+                    <input type="radio" id="wsl" name="os" value="wsl">
+                    <label for="wsl">WSL2 / Windows</label><br>
+
+                    <p>Interests:</p>
+                    <input type="checkbox" id="web" name="interest" value="web">
+                    <label for="web">Web Hacking</label><br>
+                    <input type="checkbox" id="net" name="interest" value="network">
+                    <label for="net">Network Pentest</label><br>
+
+                    <br><label>Since when do you practice?</label><br>
+                    <input type="date" name="start_date" style="background: #000; color: #bc13fe; border: 1px solid #bc13fe;"><br><br>
+
+                    <label>Difficulty Preference:</label><br>
+                    <select name="difficulty" style="background: #000; color: #bc13fe; border: 1px solid #bc13fe;">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select><br><br>
+
+                    <label>Confidence level in Linux:</label><br>
+                    <input type="range" name="confidence" min="0" max="100" style="width: 100%; accent-color: #bc13fe;"><br><br>
+
+                    <label>Upload your own Write-up (PDF):</label><br>
+                    <input type="file" name="report"><br><br>
+
+                    <label>Comments:</label><br>
+                    <textarea name="comments" rows="4" cols="30" style="width: 100%; background: #ffffff; color: #fff; border: 1px solid #bc13fe;"></textarea><br><br>
+
+                    <div style="text-align: center;">
+                        <input type="submit" value="Submit" style="cursor: pointer; padding: 10px 20px;">
+                        <input type="reset" value="Clear Form" style="cursor: pointer; padding: 10px 20px;">
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        <div class="rodape-div">
+            <div class="rodape-div-1">
+                <span><b>Navigation</b></span>
+                <a href="../index.html">Home</a>
+                <a href="CTFs.html">CTFs</a>
+                <a href="Form.html">Subscription</a>
+            </div>
+        <div class="rodape-final">
+            <a href="#topo" style="color: #00ffff; text-decoration: none; font-size: 11px;">[ VOLTAR AO TOPO ]</a>
+        </div>
+    </footer>
+</body>
+</html>

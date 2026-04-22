@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="../Icons/hacker.png">
+    <title>CTFs | Writeups</title>
+</head>
+<body>
+    <div id="topo"></div>
+
+    <div id="bodyindex">
+        <header>
+            <nav>
+                <ul class="menu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="CTFs.html">CTFs</a></li>
+                    <li><a href="Form.html">Subscription</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="hero-section"></div>
+
+        <br style="clear: both;">
+
+        <h1>CTFs</h1>
+        
+        <div style="max-width: 800px; margin: 0 auto;"> 
+            <div style="text-align: center; margin-bottom: 30px;">
+                <a href="#checklist" style="margin: 0 10px; color: #bc13fe;">[ Checklist ]</a>
+                <a href="#screenshots" style="margin: 0 10px; color: #bc13fe;">[ Screenshots ]</a>
+            </div>
+
+            <h1>My first CTF using <b>WSL</b> and windows interface</h1>
+
+            <h3>To get more information about what I used:</h3>
+            <u><a href="https://tryhackme.com/room/kenobi" style="color: #00ffff;">TryHackMe - Kenobi CTF i've tried</a></u><br/>
+            <u><a href="https://learn.microsoft.com/en-us/windows/wsl/about" style="color: #00ffff;">WSL</a></u><br/>
+            <u><a href="https://www.kali.org/" style="color: #00ffff;">Kali Linux</a></u>
+
+            <br/>
+            <h5>My experience</h5>
+            <p>
+
+                First connect to tryhackme's vpn to connect my machine to them I'm using the Windows<br>
+
+                interface the name of machine it's <b>Kenobi</b> because I never did it using windows<br>
+
+                always <i>kali Linux</i> interface, this is gonna challenger me a little bit I have one<br>
+
+                hour to get the flagss. First I ping the target to see if connect it's successful.
+
+            </p>
+
+
+            <p>
+
+                After I put my system in <u>super user</u> which give me access than normal user don't have.<br>
+
+                Ok starting my ctf game with the famous tool in pentest world name is <b>nmap</b>.<br>
+
+                Found this services and I know we have a lot vulnerabilities to explore smb and netbios.<br>
+
+                <b>smb</b> is a protocol used in business and <i>NetBIOS</i> is <u>exploitable</u>.
+
+            </p>
+
+
+            <p>
+
+                After ir I enumeration this protocol which use to have access by username and password<br>
+
+                with the same word <b>"anonymous"</b>, the tool I used is called <i>enum4linux</i> and I<br>
+
+                get the result I was expecting. Have a directory open to <u>mount</u> with this command.<br>
+
+                After it started my problems with <b>WSL</b> because its a new implementation.
+
+            </p>
+
+
+            <p>
+
+                Microsoft have some <u>Bugs</u> with mount system the problem is Windows don't allow easily<br>
+
+                share files with mount command. I search the version I got in the enumeration process<br>
+
+                with <i>nc</i> netcat. I was collecting <b>ssh key</b> from Kenobi machine and it was<br>
+
+                a <u>good experience</u> using WSL of course have a little problems but I hope they fix it.
+
+            </p>
+
+
+
+
+            <h2 id="checklist">This is the checklist I made to do this CTF</h2>
+            <h3>Reconnaissance & Enumeration</h3>
+            <ul>
+                <li>[X] Target IP: 10.64.189.192</li>
+                <li>[X] Open ports identified via Nmap</li>
+                <li>[X] ProFTPD version 1.3.5 detected</li>
+                <li>[X] SMB shares successfully listed</li>
+                <li>[X] Anonymous access confirmed on directory</li>
+                <li>[X] Location of id_rsa private key identified</li>
+            </ul>
+
+            <h3>Attack Vectors</h3>
+            <ul>
+                <li>[X] Exploiting SITE CPFR command</li>
+                <li>[X] Exploiting SITE CPTO command</li>
+                <li>[X] Copying the key to a mountable directory</li>
+                <li>[X] Attempting mount on WSL system</li>
+                <li>[X] Troubleshooting network permissions</li>
+                <li>[X] Downloading credentials to local machine</li>
+            </ul>
+
+            <h3>Post-Exploitation & Objectives</h3>
+            <ul>
+                <li>[ ] Changing key permissions (chmod 600)</li>
+                <li>[ ] SSH connection via Windows/WSL terminal</li>
+                <li>[ ] Capturing user flag (user.txt)</li>
+                <li>[ ] Checking binaries with SUID bit</li>
+                <li>[ ] Privilege escalation to root</li>
+                <li>[ ] Capturing final flag (root.txt)</li>
+            </ul>
+
+            <br>
+            <h3 id="screenshots">Screenshots of the process:</h3>
+
+           
+
+            <div style="text-align: center;">
+
+                <h3>First Flag</h3>
+
+                <img src="../Images/first-flag.png" alt="First Flag" width="600" style="border: 1px solid #bc13fe; margin-bottom: 20px;">
+
+               
+
+                <h3>Second Flag</h3>
+
+                <img src="../Images/second-flag.png" alt="Second Flag" width="600" style="border: 1px solid #bc13fe; margin-bottom: 20px;">
+
+               
+
+                <h3>Third Flag</h3>
+
+                <img src="../Images/third-flag.png" alt="Third Flag" width="600" style="border: 1px solid #bc13fe; margin-bottom: 20px;">
+
+               
+
+                <h3>Fourth Flag</h3>
+
+                <img src="../Images/fourth-flag.png" alt="Fourth Flag" width="600" style="border: 1px solid #bc13fe; margin-bottom: 20px;">
+
+               
+
+                <h3>Fifth Flag</h3>
+
+                <img src="../Images/fifth-flag.png" alt="Fifth Flag" width="600" style="border: 1px solid #bc13fe; margin-bottom: 20px;">
+
+               
+
+                <h3>Last try</h3>
+
+                <img src="../Images/last-try.png" alt="Sixth Flag" width="600" style="border: 1px solid #bc13fe; margin-bottom: 20px;">
+
+            </div>
+
+            <h4>For final results my reaction was literally like that : </h4>
+
+            <div style="text-align: center;">
+
+                <audio controls>
+
+                    <source src="../Audio/myreaction.flac" type="audio/flac">
+
+                </audio>
+
+            </div>
+
+            <h5>Thanks to stay here and read my writeup, I hope you enjoy it and learn something new, and if you have any question or suggestion please don't hesitate to contact me.</h5>
+
+            <p>
+
+                <b>Technical Overview:</b> The Kenobi machine demonstrates the critical danger of keeping outdated protocols like SMBv1
+
+                and exploitable ProFTPD versions. These vulnerabilities allowed me to move files and gain initial access.<br>
+
+                <i>Conclusion:</i> Although the <u>WSL implementation</u> presented mount bugs, it served as a powerful tool
+
+                for executing Linux-based security tools directly from the Windows interface.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div style="text-align: center; margin-bottom: 30px;">
+
+    <a href="#checklist" style="margin: 0 10px; color: #bc13fe;">[ Checklist ]</a>
+
+    <a href="#screenshots" style="margin: 0 10px; color: #bc13fe;">[ Screenshots ]</a>
+
+</div> 
+
+    <footer class="rodape">
+        <div class="rodape-div">
+            <div class="rodape-div-1">
+                <span><b>Navigation</b></span>
+                <a href="../index.html">Home</a>
+                <a href="CTFs.html">CTFs</a>
+                <a href="Form.html">Contact</a>
+            </div>
+        <div class="rodape-div-2">
+            <a href="#top" style="color: #00ffff; text-decoration: none; font-size: 11px;">[ BACK TO TOP ]</a>
+        </div>
+    </footer>
+</body>
+</html>
