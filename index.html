@@ -3,69 +3,362 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="Icons/hacker.png">
-    <title>My CTFs | Portfolio</title>
+    
+    <title>DrakenStudent | Cybersecurity & Penetration Testing</title>
 </head>
 <body>
     <div id="topo"></div>
 
-    <div id="bodyindex">
-        <header>
-            <nav>
-                <ul class="menu">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="Pages/CTFs.html">CTFs</a></li>
-                    <li><a href="Pages/Form.html">Subscription</a></li>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top border-bottom border-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-skull-crossbones"></i> DrakenStudent
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Pages/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Pages/CTFs.html">CTFs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Pages/services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Pages/Form.html">Contact</a>
+                    </li>
                 </ul>
-            </nav>
-        </header>
-        <div class="hero-section">
-         </div>
-
-        <div id="bodyindex">
-
-        <br style="clear: both;">
-
-        <h1>My CTFs</h1>
-        
-        <p style="text-align: center;">
-            This page is for registering my <b>pentest progress</b> using CTFs,<br>
-            and also for sharing my writeups with the world.
-        </p>
-
-        <video width="600" controls style="display: block; margin: 0 auto;">
-            <source src="Videos/Introvideo.mp4" type="video/mp4">
-            Seu navegador não suporta o formato de vídeo.
-        </video>
-
-        <section style="margin-top: 50px;">
-            <h2>The OS & Arsenal</h2>
-            <p>
-                I primarily use <u>Linux</u> distributions like <b>Kali</b>, <b>Pop!_OS</b>, and <b>Ubuntu</b>.<br>
-                For specific tasks, I switch to <b>Windows</b> or use my <b>MacBook M1</b><br>
-                with virtual machines to assist in complex environments.
-            </p>
-            
-            <p>
-                My main toolset includes <b>Nmap</b> and <b>Burp Suite</b>, supplemented by<br>
-                essential tools such as <i>Dirbuster</i>, <i>Hydra</i>, <i>Metasploit</i>, and others,<br>
-                depending on the specific requirements of each CTF challenge.
-            </p>
-        </section>
-    </div>
-
-    <footer class="rodape">
-        <div class="rodape-div">
-            <div class="rodape-div-1">
-                <span><b>Navigation</b></span>
-                <a href="index.html">Home</a>
-                <a href="Pages/CTFs.html">CTFs</a>
-                <a href="Pages/Form.html">Contact</a>
             </div>
-            <a href="#topo" style="color: #00ffff; text-decoration: none; font-size: 11px;">[ VOLTAR AO TOPO ]</a>
+        </div>
+    </nav>
+
+    <section class="hero-section d-flex align-items-center justify-content-center">
+        <div class="text-center hero-text">
+            <h1 class="mb-4">
+                <i class="fas fa-shield-alt"></i> Cybersecurity Professional
+            </h1>
+            <p class="lead mb-5">
+                Advanced Penetration Testing & Security Assessments
+            </p>
+            <div class="btn-group" role="group">
+                <a href="Pages/services.html" class="btn btn-custom btn-lg me-2">
+                    <i class="fas fa-briefcase"></i> View Services
+                </a>
+                <a href="Pages/Form.html" class="btn btn-outline-custom btn-lg">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container my-5">
+        
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="text-custom mb-4">Welcome to My Portfolio</h2>
+                
+                <p class="text-light fs-5 mb-4">
+                    I'm <strong>DrakenStudent</strong>, a dedicated cybersecurity professional specializing in penetration testing 
+                    and security assessments. With expertise in identifying vulnerabilities across networks, web applications, and 
+                    systems, I help organizations strengthen their security posture against evolving threats.
+                </p>
+
+                <p class="text-light fs-5 mb-4">
+                    My approach combines thorough technical analysis with clear, actionable recommendations. Whether you need an 
+                    external security assessment, internal network testing, or comprehensive red team operations, I'm equipped to 
+                    deliver results that matter.
+                </p>
+
+                <p class="text-light fs-5">
+                    This portfolio showcases my CTF achievements, service offerings, and security expertise. Explore to learn more 
+                    about how I can help protect your organization.
+                </p>
+            </div>
+        </section>
+
+        <hr class="border-custom my-5">
+
+        <section class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <h2 class="text-custom mb-4 text-center">Featured Services</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card card-custom">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-box"></i> Blackbox Testing
+                                </h5>
+                                <p class="card-text text-light">
+                                    Zero-knowledge penetration testing simulating real external attackers. Identifies exposed 
+                                    vulnerabilities and attack entry points.
+                                </p>
+                                <a href="Pages/services.html#blackbox" class="text-custom text-decoration-none">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card card-custom">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-fire"></i> Red Team Assessment
+                                </h5>
+                                <p class="card-text text-light">
+                                    Advanced adversarial engagement testing your entire security program against sophisticated attack scenarios.
+                                </p>
+                                <a href="Pages/services.html#redteam" class="text-custom text-decoration-none">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card card-custom">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-eye"></i> Whitebox Testing
+                                </h5>
+                                <p class="card-text text-light">
+                                    Full-knowledge testing with source code access. Perfect for identifying vulnerabilities 
+                                    before production deployment.
+                                </p>
+                                <a href="Pages/services.html#whitebox" class="text-custom text-decoration-none">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card card-custom">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-square"></i> Graybox Testing
+                                </h5>
+                                <p class="card-text text-light">
+                                    Partial-knowledge testing balancing realistic scenarios with thorough vulnerability discovery.
+                                </p>
+                                <a href="Pages/services.html#graybox" class="text-custom text-decoration-none">
+                                    Learn more <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="Pages/services.html" class="btn btn-custom">
+                        <i class="fas fa-briefcase"></i> View All Services
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-custom my-5">
+
+        <section class="row mb-5">
+            <div class="col-lg-10 mx-auto">
+                <h2 class="text-custom mb-4 text-center">Recent CTF Achievements</h2>
+                
+                <p class="text-light text-center mb-4">
+                    I continuously improve my skills through hands-on CTF challenges and security assessments. Here are some highlights:
+                </p>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card card-custom text-center">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-flag fa-2x"></i>
+                                </h5>
+                                <h6 class="text-custom">Kenobi - TryHackMe</h6>
+                                <p class="card-text text-light small mb-2">
+                                    Network penetration testing using WSL and Windows environment
+                                </p>
+                                <span class="badge bg-warning text-dark">In Progress</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card card-custom text-center">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-trophy fa-2x"></i>
+                                </h5>
+                                <h6 class="text-custom">Continuous Learning</h6>
+                                <p class="card-text text-light small mb-2">
+                                    Active participation in CTF competitions and challenge platforms
+                                </p>
+                                <span class="badge bg-success">Active</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card card-custom text-center">
+                            <div class="card-body">
+                                <h5 class="card-title text-custom mb-3">
+                                    <i class="fas fa-certificate fa-2x"></i>
+                                </h5>
+                                <h6 class="text-custom">Skills Development</h6>
+                                <p class="card-text text-light small mb-2">
+                                    Mastering penetration testing methodologies and security tools
+                                </p>
+                                <span class="badge bg-info">In Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="Pages/CTFs.html" class="btn btn-custom">
+                        <i class="fas fa-laptop"></i> View All CTFs & Write-ups
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-custom my-5">
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="text-custom mb-4 text-center">Why Choose My Services?</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="d-flex gap-3">
+                            <div>
+                                <i class="fas fa-check-circle fa-2x text-custom"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-custom">Expert Knowledge</h5>
+                                <p class="text-light small">
+                                    Comprehensive understanding of penetration testing methodologies and real-world attack scenarios
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex gap-3">
+                            <div>
+                                <i class="fas fa-check-circle fa-2x text-custom"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-custom">Ethical Standards</h5>
+                                <p class="text-light small">
+                                    Strict adherence to ethical hacking principles with comprehensive NDA protection
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex gap-3">
+                            <div>
+                                <i class="fas fa-check-circle fa-2x text-custom"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-custom">Clear Reporting</h5>
+                                <p class="text-light small">
+                                    Detailed vulnerability reports with actionable remediation recommendations
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="d-flex gap-3">
+                            <div>
+                                <i class="fas fa-check-circle fa-2x text-custom"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-custom">Post-Engagement Support</h5>
+                                <p class="text-light small">
+                                    Ongoing support to discuss findings and guide remediation efforts
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-custom my-5">
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="text-custom mb-4">Ready to Strengthen Your Security?</h2>
+                
+                <p class="text-light fs-5 mb-4">
+                    Let's discuss your security needs and find the right testing approach for your organization.
+                </p>
+
+                <div class="btn-group" role="group">
+                    <a href="Pages/services.html" class="btn btn-custom me-2">
+                        <i class="fas fa-briefcase"></i> Explore Services
+                    </a>
+                    <a href="Pages/Form.html" class="btn btn-outline-custom">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark border-top border-custom mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h6 class="text-custom mb-3">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none text-light link-custom">Home</a></li>
+                        <li><a href="Pages/about.html" class="text-decoration-none text-light link-custom">About</a></li>
+                        <li><a href="Pages/CTFs.html" class="text-decoration-none text-light link-custom">CTFs</a></li>
+                        <li><a href="Pages/services.html" class="text-decoration-none text-light link-custom">Services</a></li>
+                        <li><a href="Pages/Form.html" class="text-decoration-none text-light link-custom">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h6 class="text-custom mb-3">Contact</h6>
+                    <p class="text-light small">Email: myemail@github.com</p>
+                    <p class="text-light small">Phone: +55 99999-9999</p>
+                    <p class="text-light small">GitHub: @DrakenStudent</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <h6 class="text-custom mb-3">Social</h6>
+                    <a href="https://github.com/DrakenStudent" class="text-light me-3" target="_blank"><i class="fab fa-github fa-lg"></i></a>
+                    <a href="#" class="text-light me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                </div>
+            </div>
+            <hr class="border-custom">
+            <div class="text-center text-light small">
+                <p>&copy; 2024 DrakenStudent Security. All rights reserved. | <a href="#topo" class="text-custom text-decoration-none">Back to Top</a></p>
+            </div>
         </div>
     </footer>
-    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

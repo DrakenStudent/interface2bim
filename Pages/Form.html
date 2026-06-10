@@ -3,141 +3,361 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../css/style.css">
     <link rel="icon" type="image/png" href="../Icons/hacker.png">
-    <title>Subscription & Resources | Portfolio</title>
+    
+    <title>Contact & Subscription | DrakenStudent</title>
 </head>
 <body>
     <div id="topo"></div>
 
-    <div id="bodyindex">
-        <header>
-            <nav>
-                <ul class="menu">
-                    <li><a href="../index.html">Home</a></li>
-                    <li><a href="CTFs.html">CTFs</a></li>
-                    <li><a href="Form.html">Subscription</a></li>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top border-bottom border-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="fas fa-skull-crossbones"></i> DrakenStudent
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="CTFs.html">CTFs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="Form.html">Contact</a>
+                    </li>
                 </ul>
-            </nav>
-        </header>
-
-        <br style="clear: both;">
-
-        <h1>Subscribe here to be notified of new CTFs!</h1>
-
-<div style="max-width: 800px; margin: 0 auto; padding: 20px;">
-    
-    <h3>Completed Machines Summary</h3>
-    
-    <table style="width: 100%; border-collapse: collapse; margin: 20px 0; background-color: rgba(0, 0, 0, 0.6); border: 1px solid #bc13fe;">
-        <thead>
-            <tr style="background-color: #bc13fe; color: #000;">
-                <th style="padding: 10px; text-align: left;">Machine Name</th>
-                <th style="padding: 10px; text-align: left;">Difficulty</th>
-                <th style="padding: 10px; text-align: left;">Platform</th>
-                <th style="padding: 10px; text-align: left;">Status</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr style="border-bottom: 1px solid #bc13fe;">
-                <td style="padding: 10px; color: #fff;">Kenobi</td>
-                <td style="padding: 10px; color: #fff;">Easy</td>
-                <td style="padding: 10px; color: #fff;">TryHackMe</td>
-                <td style="padding: 10px; color: #00ffff;">Almost Completed</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <br>
-
-    <h3>Tool Compatibility (WSL vs Native)</h3>
-    <table style="width: 100%; border-collapse: collapse; margin: 20px 0; background-color: rgba(0, 0, 0, 0.6); border: 1px solid #bc13fe;">
-        <thead>
-            <tr style="background-color: #bc13fe; color: #000;">
-                <th style="padding: 10px; text-align: left;">Tool</th>
-                <th style="padding: 10px; text-align: left;">WSL Support</th>
-                <th style="padding: 10px; text-align: left;">Observation</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr style="border-bottom: 1px solid #bc13fe;">
-                <td style="padding: 10px; color: #fff;">Nmap</td>
-                <td style="padding: 10px; color: #fff;">Full</td>
-                <td style="padding: 10px; color: #fff;">Works perfectly</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <hr style="border: 1px solid #bc13fe; margin: 40px 0;">
-
-    <form action="#" method="post">
-                <fieldset style="border: 1px solid #bc13fe; padding: 20px; margin-bottom: 20px;">
-                    <legend style="color: #00ffff; padding: 0 10px;">Personal Information</legend>
-                    
-                    <label>Name:</label><br>
-                    <input type="text" name="name" required><br><br>
-
-                    <label>Email:</label><br>
-                    <input type="email" name="email" required><br><br>
-
-                    <label>Experience Level (1-10):</label><br>
-                    <input type="number" name="level" min="1" max="10"><br><br>
-                </fieldset>
-
-                <fieldset style="border: 1px solid #bc13fe; padding: 20px;">
-                    <legend style="color: #00ffff; padding: 0 10px;">CTF Preferences</legend>
-
-                    <p>Preferred OS for Pentest:</p>
-                    <input type="radio" id="kali" name="os" value="kali">
-                    <label for="kali">Kali Linux</label><br>
-                    <input type="radio" id="wsl" name="os" value="wsl">
-                    <label for="wsl">WSL2 / Windows</label><br>
-
-                    <p>Interests:</p>
-                    <input type="checkbox" id="web" name="interest" value="web">
-                    <label for="web">Web Hacking</label><br>
-                    <input type="checkbox" id="net" name="interest" value="network">
-                    <label for="net">Network Pentest</label><br>
-
-                    <br><label>Since when do you practice?</label><br>
-                    <input type="date" name="start_date" style="background: #000; color: #bc13fe; border: 1px solid #bc13fe;"><br><br>
-
-                    <label>Difficulty Preference:</label><br>
-                    <select name="difficulty" style="background: #000; color: #bc13fe; border: 1px solid #bc13fe;">
-                        <option value="easy">Easy</option>
-                        <option value="medium">Medium</option>
-                        <option value="hard">Hard</option>
-                    </select><br><br>
-
-                    <label>Confidence level in Linux:</label><br>
-                    <input type="range" name="confidence" min="0" max="100" style="width: 100%; accent-color: #bc13fe;"><br><br>
-
-                    <label>Upload your own Write-up (PDF):</label><br>
-                    <input type="file" name="report"><br><br>
-
-                    <label>Comments:</label><br>
-                    <textarea name="comments" rows="4" cols="30" style="width: 100%; background: #ffffff; color: #fff; border: 1px solid #bc13fe;"></textarea><br><br>
-
-                    <div style="text-align: center;">
-                        <input type="submit" value="Submit" style="cursor: pointer; padding: 10px 20px;">
-                        <input type="reset" value="Clear Form" style="cursor: pointer; padding: 10px 20px;">
-                    </div>
-                </fieldset>
-            </form>
-        </div>
-    </div>
-
-    <footer class="rodape">
-        <div class="rodape-div">
-            <div class="rodape-div-1">
-                <span><b>Navigation</b></span>
-                <a href="../index.html">Home</a>
-                <a href="CTFs.html">CTFs</a>
-                <a href="Form.html">Subscription</a>
             </div>
-        <div class="rodape-final">
-            <a href="#topo" style="color: #00ffff; text-decoration: none; font-size: 11px;">[ VOLTAR AO TOPO ]</a>
+        </div>
+    </nav>
+
+    <section class="hero-section d-flex align-items-center justify-content-center"></section>
+
+    <main class="container my-5">
+        
+        <h1 class="mb-5">Get In Touch</h1>
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h3 class="text-custom mb-4">Completed Machines Summary</h3>
+                
+                <div class="table-responsive">
+                    <table class="table table-dark table-striped">
+                        <thead>
+                            <tr>
+                                <th>Machine Name</th>
+                                <th>Difficulty</th>
+                                <th>Platform</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Kenobi</td>
+                                <td>Easy</td>
+                                <td>TryHackMe</td>
+                                <td><span class="badge bg-warning text-dark">Almost Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h3 class="text-custom mb-4">Tool Compatibility (WSL vs Native)</h3>
+                
+                <div class="table-responsive">
+                    <table class="table table-dark table-striped">
+                        <thead>
+                            <tr>
+                                <th>Tool</th>
+                                <th>WSL Support</th>
+                                <th>Observation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Nmap</td>
+                                <td><span class="badge bg-success">Full</span></td>
+                                <td>Works perfectly</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h3 class="text-custom mb-4">Our Location</h3>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1841850034403!2d-74.00601692346928!3d40.71282573485499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a27dfdd27b5%3A0xa5fac8f9b0a8d5c0!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <p class="text-light text-center mt-3"><em>Replace the map link with your actual location coordinates</em></p>
+            </div>
+        </section>
+
+        <hr class="border-custom my-5">
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <form id="subscriptionForm" name="subscriptionForm" method="POST" novalidate>
+                    
+                    <fieldset class="mb-4">
+                        <legend class="text-custom mb-3"><i class="fas fa-user"></i> Personal Information</legend>
+                        
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name:</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                            <small class="text-danger d-none" id="nameError">Please enter your name</small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                            <small class="text-danger d-none" id="emailError">Please enter a valid email</small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="level" class="form-label">Experience Level (1-10):</label>
+                            <input type="number" class="form-control" id="level" name="level" min="1" max="10">
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="mb-4">
+                        <legend class="text-custom mb-3"><i class="fas fa-tasks"></i> Service Request</legend>
+
+                        <div class="mb-3">
+                            <label for="serviceType" class="form-label">Which service are you interested in?</label>
+                            <select class="form-select" id="serviceType" name="service_type">
+                                <option value="blackbox">Blackbox Testing</option>
+                                <option value="redteam">Red Team Assessment</option>
+                                <option value="whitebox">Whitebox Testing</option>
+                                <option value="graybox">Graybox Testing</option>
+                                <option value="other">Other / Consultation</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label d-block">Preferred Communication Method:</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="email-contact" name="contact_method" value="email" checked>
+                                <label class="form-check-label" for="email-contact">Email</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="phone-contact" name="contact_method" value="phone">
+                                <label class="form-check-label" for="phone-contact">Phone</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="both-contact" name="contact_method" value="both">
+                                <label class="form-check-label" for="both-contact">Both</label>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label d-block">Service Focus Areas:</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="network-focus" name="focus" value="network">
+                                <label class="form-check-label" for="network-focus">Network Security</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="web-focus" name="focus" value="web">
+                                <label class="form-check-label" for="web-focus">Web Application Security</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="app-focus" name="focus" value="application">
+                                <label class="form-check-label" for="app-focus">Application Security</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="incident-focus" name="focus" value="incident">
+                                <label class="form-check-label" for="incident-focus">Incident Response</label>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="timeline" class="form-label">Preferred Engagement Timeline:</label>
+                            <select class="form-select" id="timeline" name="timeline">
+                                <option value="immediate">Immediate (Next 2 weeks)</option>
+                                <option value="month">Within a Month</option>
+                                <option value="quarter">Within a Quarter</option>
+                                <option value="flexible">Flexible / To be discussed</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="budget" class="form-label">Budget Range:</label>
+                            <select class="form-select" id="budget" name="budget">
+                                <option value="startup">Startup / Limited ($5k - $10k)</option>
+                                <option value="small">Small Business ($10k - $25k)</option>
+                                <option value="medium">Medium Enterprise ($25k - $50k)</option>
+                                <option value="large">Large Enterprise ($50k+)</option>
+                                <option value="notdecided">Not yet decided</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="comments" class="form-label">Project Description:</label>
+                            <textarea class="form-control" id="comments" name="comments" rows="5" placeholder="Tell me about your project, security concerns, and specific goals..."></textarea>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="report" class="form-label">Attach Previous Security Reports (Optional):</label>
+                            <input type="file" class="form-control" id="report" name="report" accept=".pdf,.doc,.docx">
+                            <small class="text-light">Max 10MB - PDF, Word or similar formats</small>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="mb-4">
+                        <legend class="text-custom mb-3"><i class="fas fa-lock"></i> Additional Information</legend>
+
+                        <div class="mb-3">
+                            <label class="form-label d-block">How did you find me?</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="referral" name="source" value="referral">
+                                <label class="form-check-label" for="referral">Referral</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="search" name="source" value="search">
+                                <label class="form-check-label" for="search">Search Engine</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="social" name="source" value="social">
+                                <label class="form-check-label" for="social">Social Media</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="other-source" name="source" value="other">
+                                <label class="form-check-label" for="other-source">Other</label>
+                            </div>
+                        </div>
+
+                        <div class="mb-3 form-check">
+                            <input class="form-check-input" type="checkbox" id="nda" name="nda" required>
+                            <label class="form-check-label" for="nda">
+                                I understand and agree to sign an NDA for all findings and recommendations
+                            </label>
+                        </div>
+
+                        <div class="mb-3 form-check">
+                            <input class="form-check-input" type="checkbox" id="updates" name="updates">
+                            <label class="form-check-label" for="updates">
+                                Subscribe to security tips and industry updates
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-custom me-2 btn-lg">
+                            <i class="fas fa-paper-plane"></i> Send Request
+                        </button>
+                        <button type="reset" class="btn btn-outline-custom btn-lg">
+                            <i class="fas fa-redo"></i> Clear Form
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <hr class="border-custom my-5">
+
+        <section class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="text-custom mb-4 text-center">Direct Contact Information</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <i class="fas fa-envelope fa-2x text-custom mb-3"></i>
+                            <h5 class="text-custom">Email</h5>
+                            <p class="text-light">
+                                <a href="mailto:myemail@github.com" class="text-custom text-decoration-none">
+                                    myemail@github.com
+                                </a>
+                            </p>
+                            <small class="text-light">Response within 24 hours</small>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <i class="fas fa-phone fa-2x text-custom mb-3"></i>
+                            <h5 class="text-custom">Phone</h5>
+                            <p class="text-light">
+                                <a href="tel:+5599999999" class="text-custom text-decoration-none">
+                                    +55 99999-9999
+                                </a>
+                            </p>
+                            <small class="text-light">Available for consultations</small>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <i class="fas fa-github fa-2x text-custom mb-3"></i>
+                            <h5 class="text-custom">GitHub</h5>
+                            <p class="text-light">
+                                <a href="https://github.com/DrakenStudent" class="text-custom text-decoration-none" target="_blank">
+                                    @DrakenStudent
+                                </a>
+                            </p>
+                            <small class="text-light">Check my projects</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark border-top border-custom mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h6 class="text-custom mb-3">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../index.html" class="text-decoration-none text-light link-custom">Home</a></li>
+                        <li><a href="about.html" class="text-decoration-none text-light link-custom">About</a></li>
+                        <li><a href="CTFs.html" class="text-decoration-none text-light link-custom">CTFs</a></li>
+                        <li><a href="services.html" class="text-decoration-none text-light link-custom">Services</a></li>
+                        <li><a href="Form.html" class="text-decoration-none text-light link-custom">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h6 class="text-custom mb-3">Contact</h6>
+                    <p class="text-light small">Email: myemail@github.com</p>
+                    <p class="text-light small">Phone: +55 99999-9999</p>
+                    <p class="text-light small">GitHub: @DrakenStudent</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <h6 class="text-custom mb-3">Social</h6>
+                    <a href="https://github.com/DrakenStudent" class="text-light me-3" target="_blank"><i class="fab fa-github fa-lg"></i></a>
+                    <a href="#" class="text-light me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter fa-lg"></i></a>
+                </div>
+            </div>
+            <hr class="border-custom">
+            <div class="text-center text-light small">
+                <p>&copy; 2024 DrakenStudent Security. All rights reserved. | <a href="#topo" class="text-custom text-decoration-none">Back to Top</a></p>
+            </div>
         </div>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
 </body>
 </html>

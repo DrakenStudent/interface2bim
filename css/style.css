@@ -1,0 +1,302 @@
+body {
+    background-color: #0d0216;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0e0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+    color: #bc13fe;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #bc13fe, 0 0 20px #7a0bc0;
+    margin-top: 20px;
+}
+
+:root {
+    --primary-color: #bc13fe;
+    --secondary-color: #00ffff;
+    --dark-bg: #0d0216;
+    --card-bg: #1a1a2e;
+    --border-color: #bc13fe;
+}
+
+.text-custom {
+    color: #bc13fe;
+}
+
+.border-custom {
+    border-color: #bc13fe !important;
+}
+
+.bg-custom {
+    background-color: #1a1a2e;
+}
+
+.btn-custom {
+    background-color: #bc13fe;
+    border-color: #bc13fe;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-custom:hover {
+    background-color: #a00ce5;
+    border-color: #a00ce5;
+    color: #00ffff;
+    box-shadow: 0 0 20px rgba(188, 19, 254, 0.6);
+}
+
+.card-custom {
+    background-color: #1a1a2e;
+    border: 2px solid #bc13fe;
+    box-shadow: 0 0 15px rgba(188, 19, 254, 0.3);
+    transition: all 0.3s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(188, 19, 254, 0.6);
+    border-color: #00ffff;
+}
+
+.navbar {
+    background-color: #0f051d;
+}
+
+.navbar-brand {
+    color: #bc13fe !important;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px #bc13fe;
+}
+
+.nav-link {
+    color: #bc13fe !important;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+    color: #00ffff !important;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.nav-link.active {
+    color: #00ffff !important;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.hero-section {
+    width: 100%;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #bc13fe;
+    box-shadow: 0 0 20px rgba(188, 19, 254, 0.5);
+    background: linear-gradient(to bottom, rgba(188, 19, 254, 0.2), rgba(0, 0, 0, 0.8)), url('https://wallpapercave.com/wp/wp7885422.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-text h1 {
+    text-align: center;
+    color: #bc13fe;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px #bc13fe, 0 0 40px #7a0bc0;
+    margin-bottom: 20px;
+}
+
+.hero-text .lead {
+    color: #00ffff;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.video-custom {
+    border: 2px solid #bc13fe;
+    box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+}
+
+.link-custom {
+    transition: 0.3s;
+}
+
+.link-custom:hover {
+    color: #00ffff !important;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.table {
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid #bc13fe;
+}
+
+.table-dark {
+    background-color: #1a1a2e;
+}
+
+.table thead {
+    background-color: #bc13fe;
+    color: #000;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #bc13fe;
+}
+
+.table tbody td {
+    color: #e0e0e0;
+    vertical-align: middle;
+}
+
+fieldset {
+    border: 1px solid #bc13fe !important;
+    padding: 20px !important;
+    margin-bottom: 20px !important;
+    background-color: rgba(188, 19, 254, 0.05);
+}
+
+legend {
+    color: #00ffff !important;
+    padding: 0 10px !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="file"],
+textarea,
+select {
+    background-color: #1a1a2e !important;
+    color: #bc13fe !important;
+    border: 1px solid #bc13fe !important;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+input[type="file"]:focus,
+textarea:focus,
+select:focus {
+    background-color: #0d0216 !important;
+    color: #00ffff !important;
+    border-color: #00ffff !important;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #bc13fe;
+    color: #fff;
+    border: 1px solid #bc13fe;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 5px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #a00ce5;
+    border-color: #00ffff;
+    box-shadow: 0 0 15px rgba(188, 19, 254, 0.6);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #bc13fe;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    accent-color: #bc13fe;
+}
+
+label {
+    color: #e0e0e0;
+    font-weight: 500;
+}
+
+footer {
+    background-color: #0f051d;
+}
+
+.map-container {
+    border: 2px solid #bc13fe;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+    height: 400px;
+    margin: 30px 0;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+@media (max-width: 768px) {
+
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text .lead {
+        font-size: 1.2rem;
+    }
+
+    h1, h2, h3 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-text .lead {
+        font-size: 1rem;
+    }
+
+    h1, h2, h3 {
+        font-size: 1.2rem;
+    }
+
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .col-lg-8 {
+        padding: 0;
+    }
+}
